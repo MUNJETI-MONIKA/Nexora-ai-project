@@ -1,0 +1,6 @@
+{
+  "name": "Nexora AI",
+  "description": "Nexora AI is an AI-powered startup intelligence platform that creates a Digital Twin of a startup to simulate business decisions, predict financial outcomes, and assess funding readiness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
